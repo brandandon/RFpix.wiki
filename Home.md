@@ -1,39 +1,6 @@
 Welcome to the RFpix wiki!
-
 <html>
-<body>
-<!--StartFragment--><html><head></head><body><p>&lt;p align="center"&gt;
-  &lt;img src="https://raw.githubusercontent.com/brandandon/RFpix/main/src/RFpix/Assets/RFpix-logo.png" alt="RFpix: images over the air" width="420"&gt;
-&lt;/p&gt;</p>
-<h1>Welcome to the RFpix wiki</h1>
-<p><strong>RFpix sends and receives pictures over ham radio.</strong> It's free and open source (GPL-3.0), for Windows, the Mac and Linux, and it works with the stations you already talk to: analog SSTV stations running MMSSTV or QSSTV, and digital stations running EasyPal.</p>
-<p><strong>Current version: 0.9.1 beta</strong> (December 13, 2026). <a href="https://github.com/brandandon/RFpix/releases/latest">Download it here</a>.</p>
-<h2>Four modes in one program</h2>
-
-Mode | For | Works with | What happens on a weak signal
--- | -- | -- | --
-Analog SSTV | HF (SSB) and FM | MMSSTV, QSSTV, most SSTV programs and apps | Speckles and streaks
-DRM (HamDRM) | HF (SSB) and FM | EasyPal, QSSTV | Pieces go missing; RFpix can ask for just those pieces again
-RF-FM+ | FM radios: simplex or a repeater | Other RFpix stations | Its repair data makes up lost pieces; about twice as fast as DRM
-RF-Hybrid | HF (SSB) | Other RFpix stations | A grainier picture rather than none, down to signals weaker than the noise
-
-
-<h2>On the air</h2>
-<ul>
-<li><strong>December 12, 2026:</strong> a full two-way RF-Hybrid picture QSO on 80 m between KD9DD (EM48) and K0DJK (EN34), about 430 miles. 11 of 12 pictures came through, at signals from −6 to +5 dB signal-to-noise, each found, decoded and saved by RFpix on its own.</li>
-<li><strong>December 9, 2026:</strong> RF-Hybrid's first picture over a long HF path: KD9DD to K0DJK, grainy but whole, at about +1 dB.</li>
-<li><strong>December 4, 2026:</strong> RF-Hybrid on 6 m between KD9DD and W9BED: every picture came through complete.</li>
-<li><strong>November 2026:</strong> RF-FM+ through the net's 70 cm repeater.</li>
-</ul>
-<h2>Help and feedback</h2>
-<ul>
-<li><strong>Something not working?</strong> Open RFpix's <strong>Help</strong> page: it has the troubleshooting guide and <strong>Save log for help</strong>, which puts RFpix's log in one zip file to send.</li>
-<li><strong>Found a bug or have an idea?</strong> Open an <a href="https://github.com/brandandon/RFpix/issues">issue</a>.</li>
-<li><strong>Testing on the air?</strong> Email your <em>Test results.csv</em>, and recordings of pictures that didn't come through, to <strong>RFpix.KD9DD@gmail.com</strong>.</li>
-</ul>
-<p>73 and happy picture making!</p></body></html><!--EndFragment-->
-</body>
-</html><p align="center">
+<body><p align="center">
   <img src="https://raw.githubusercontent.com/brandandon/RFpix/main/src/RFpix/Assets/RFpix-logo.png" alt="RFpix: images over the air" width="420">
 </p>
 
@@ -45,12 +12,12 @@ RF-Hybrid | HF (SSB) | Other RFpix stations | A grainier picture rather than non
 
 ## Four modes in one program
 
-| Mode | For | Works with | What happens on a weak signal |
-| --- | --- | --- | --- |
-| **Analog SSTV** | HF (SSB) and FM | MMSSTV, QSSTV, most SSTV programs and apps | Speckles and streaks |
-| **DRM** (HamDRM) | HF (SSB) and FM | EasyPal, QSSTV | Pieces go missing; RFpix can ask for just those pieces again |
-| **RF-FM+** | FM radios: simplex or a repeater | Other RFpix stations | Its repair data reconstructs missing pieces, delivering pictures at roughly twice the speed of HamDRM under comparable settings. |
-| **RF-Hybrid: HF (SSB) | Other RFpix stations | Degrades gracefully: a grainier picture instead of a completely lost transmission, even at extremely weak signal levels. |
+Mode | For | Works with | What happens on a weak signal
+-- | -- | -- | --
+Analog SSTV | HF (SSB) and FM | MMSSTV, QSSTV, most SSTV programs and apps | Speckles and streaks
+DRM (HamDRM) | HF (SSB) and FM | EasyPal, QSSTV | Pieces go missing; RFpix can ask for just those pieces again
+RF-FM+ | FM radios: simplex or a repeater | Other RFpix stations | Its repair data makes up lost pieces; about twice as fast as DRM
+RF-Hybrid | HF (SSB) | Other RFpix stations | Degrades gracefully: a grainier picture instead of a completely lost transmission, even at extremely weak signal levels. |
 
 RF-FM+ and RF-Hybrid Both are RFpix's own modes, with publicly available technical specifications documenting how they work.
 
@@ -90,4 +57,4 @@ The [[user manual](https://github.com/brandandon/RFpix/blob/main/docs/USER_MANUA
 - **Found a bug or have an idea?** Open an [[issue](https://github.com/brandandon/RFpix/issues)](https://github.com/brandandon/RFpix/issues).
 - **Testing on the air?** Email your *Test results.csv*, and recordings of pictures that didn't come through, to **RFpix.KD9DD@gmail.com**.
 
-73 and happy picture sending!
+73 and happy picture sending!</body></html>
